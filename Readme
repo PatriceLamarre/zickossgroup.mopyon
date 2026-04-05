@@ -1,0 +1,24 @@
+/*src/
+├── index.js
+├── config/
+│   └── constants.js
+├── core/
+│   ├── roomStore.js
+│   ├── sessionStore.js
+│   └── cleanup.js
+├── games/
+│   └── mopyon/
+│       ├── engine.js
+│       ├── rules.js
+│       ├── roomFactory.js
+│       └── serializers.js
+├── sockets/
+│   ├── registerSocketHandlers.js
+│   ├── roomHandlers.js
+│   ├── moveHandlers.js
+│   ├── undoHandlers.js
+│   └── sessionHandlers.js
+└── utils/
+    ├── codes.js
+    ├── names.js
+    └── players.js*/

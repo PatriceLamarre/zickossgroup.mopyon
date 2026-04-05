@@ -1,0 +1,1 @@
+export const sessions = new Map(); // sessionId -> { roomId, role, symbol, createdAt, lastSeen }
